@@ -1,0 +1,6 @@
+{
+  "name": "3X-UI Admin",
+  "description": "Mobile management client for 3x-ui panels with login, live traffic dashboard, online users, V2Ray inbound creation, and full user management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
